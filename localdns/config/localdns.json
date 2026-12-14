@@ -1,0 +1,12 @@
+{
+  "api": {
+    "http": "0.0.0.0:9099"
+  },
+  "cache_memory_mb": 16,
+  "dns": {
+    "reuse_address": true,
+    "reuse_port": false,
+    "tcp_listen": ":53",
+    "udp_listen": ":53"
+  }
+}

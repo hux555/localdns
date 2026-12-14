@@ -1,0 +1,80 @@
+[
+  {
+    "auto_update": true,
+    "detected_format": "srs",
+    "enable_regexp": true,
+    "enabled": true,
+    "files": "rules/online/custom_cn/tencent.srs",
+    "last_updated": "2026-11-19T10:24:28Z",
+    "name": "腾讯规则",
+    "rule_count": 689,
+    "type": "custom_cn",
+    "update_interval_hours": 24,
+    "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/sing/geo/geosite/tencent.srs"
+  },
+  {
+    "auto_update": true,
+    "detected_format": "srs",
+    "enable_regexp": true,
+    "enabled": false,
+    "files": "rules/online/custom_cn/apple-update.srs",
+    "last_updated": "2026-12-11T22:20:22Z",
+    "name": "苹果系统更新",
+    "rule_count": 21,
+    "type": "custom_cn",
+    "update_interval_hours": 24,
+    "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/sing/geo/geosite/apple-update.srs"
+  },
+  {
+    "auto_update": true,
+    "detected_format": "srs",
+    "enable_regexp": true,
+    "enabled": false,
+    "files": "rules/online/custom_cn/apple-cn.srs",
+    "last_updated": "2026-12-11T22:20:22Z",
+    "name": "苹果国内域名",
+    "rule_count": 165,
+    "type": "custom_cn",
+    "update_interval_hours": 24,
+    "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/sing/geo/geosite/apple-cn.srs"
+  },
+  {
+    "auto_update": true,
+    "detected_format": "srs",
+    "enable_regexp": true,
+    "enabled": false,
+    "files": "rules/online/custom_cn/applecn-75bf0f58.srs",
+    "last_updated": "2026-12-11T22:20:22Z",
+    "name": "苹果中国区",
+    "rule_count": 302,
+    "type": "custom_cn",
+    "update_interval_hours": 24,
+    "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/sing/geo/geosite/apple@cn.srs"
+  },
+  {
+    "auto_update": true,
+    "detected_format": "srs",
+    "enable_regexp": true,
+    "enabled": true,
+    "files": "rules/online/custom_cn/apple.srs",
+    "last_updated": "2026-12-11T00:43:47Z",
+    "name": "苹果全家桶",
+    "rule_count": 1670,
+    "type": "custom_cn",
+    "update_interval_hours": 24,
+    "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/sing/geo/geosite/apple.srs"
+  },
+  {
+    "auto_update": true,
+    "detected_format": "txt",
+    "enable_regexp": true,
+    "enabled": true,
+    "files": "rules/online/custom_cn/direct-tld-list.srs",
+    "last_updated": "2026-12-11T00:43:47Z",
+    "name": "直联顶级域名",
+    "rule_count": 49,
+    "type": "custom_cn",
+    "update_interval_hours": 24,
+    "url": "https://raw.githubusercontent.com/Loyalsoldier/v2ray-rules-dat/release/direct-tld-list.txt"
+  }
+]

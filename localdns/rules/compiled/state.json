@@ -1,0 +1,158 @@
+{
+  "adguard": {
+    "errors": {},
+    "files": {},
+    "fingerprint": "4424c4f4892e6bacce4fb8d450f3dfe6b0b84008d1c59d29de13c7b8415c8f16",
+    "reports": {}
+  },
+  "custom_cn": {
+    "bundle": "44f0216a5e56a974e407c5bc1c487cc30187430fbcdff709efcbd03072f33553",
+    "fingerprint": "0046ad3bb8f4580e6714bbd35fe2c5c5be3a58189dfd538fcc5c1a94b28c9c6a",
+    "sources": {
+      "rules/online/custom_cn/apple-cn.srs": {
+        "dataset": "",
+        "download": "2bd626d83639034142b9d962f775012ec42431909cd8fd6cd21e704478cd4ede",
+        "source": "50129b3d11209987f0170d843c92b3a25b4b7bcece39f40c1a511049e2aa69de",
+        "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/sing/geo/geosite/apple-cn.srs"
+      },
+      "rules/online/custom_cn/apple-update.srs": {
+        "dataset": "",
+        "download": "50e81bd8a05da138fd25cd59166ddb021b1807384b0753bd999e3c9d6f00a949",
+        "source": "0dd6a28e7cba1b36f4c9a9851560c1270dd6ffe7866d8de0bb38a3153b29ff34",
+        "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/sing/geo/geosite/apple-update.srs"
+      },
+      "rules/online/custom_cn/apple.srs": {
+        "dataset": "",
+        "download": "8faf10104eebf635ca39a01ba63533537f2d14f2bf1e3f9ad4b9b1204d6e3eb1",
+        "source": "7e759f25d2b7bfae686c26d61a6e6f5313bfdb3c167a261c0bd9d8bc5409969b",
+        "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/sing/geo/geosite/apple.srs"
+      },
+      "rules/online/custom_cn/applecn-75bf0f58.srs": {
+        "dataset": "",
+        "download": "ba82d236844aee9afb78f54a2dd90e3540c5e12c87bf8a3552cf629ea7ad01fd",
+        "source": "e5a29ed8deb539d7f02a9fdbb050677da51f05b517b30ebdb4ec5df540000ce2",
+        "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/sing/geo/geosite/apple@cn.srs"
+      },
+      "rules/online/custom_cn/direct-tld-list.srs": {
+        "dataset": "",
+        "download": "fab35d2e4f03c354c8c2f35765b8378069edcd8a67a6fce310422243d5bccb1b",
+        "source": "dbfa8519da739f7729555415be1b63d85ac2d903a3c47938505287c80953ed43",
+        "url": "https://raw.githubusercontent.com/Loyalsoldier/v2ray-rules-dat/release/direct-tld-list.txt"
+      },
+      "rules/online/custom_cn/tencent.srs": {
+        "dataset": "",
+        "download": "2fa6f7e85025b4ff222e593c66cff96f8209e0e3c735b5ba4ad21557ab4dba5f",
+        "source": "6209863175b87d92cf10204f72c71905752807876290a552665590ed39569bc0",
+        "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/sing/geo/geosite/tencent.srs"
+      }
+    }
+  },
+  "custom_non_cn": {
+    "bundle": "ee3fd3c804502ce8b3d0a56d16124f121fda378b233c828017eb01f502d8c2f9",
+    "fingerprint": "964090583b3ef2c26474cb646014bfba804ee9e68bd7158ed7c70f974acfd1a8",
+    "sources": {
+      "rules/online/custom_non_cn/bing.srs": {
+        "dataset": "",
+        "download": "03b36b7b8689d15d3545deb6e6207f04bb35971b097ff59438fbd62dd4576c80",
+        "source": "0b90be0f31a2dcf3c415b99a0f895fa677119ca9a0aa2c33c6eb353b9f5b807f",
+        "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/sing/geo/geosite/bing.srs"
+      },
+      "rules/online/custom_non_cn/category-ai-chat-cn.srs": {
+        "dataset": "",
+        "download": "4b4c737422b2ce5f0062aefbf3afc8e34aaa432f8021d71a447420cc9357d360",
+        "source": "312d5f200ba821b8bc6f06c578115c262dd359b1a663934646884fd8f82ad7c9",
+        "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/sing/geo/geosite/category-ai-chat-!cn.srs"
+      },
+      "rules/online/custom_non_cn/google.srs": {
+        "dataset": "",
+        "download": "305b315bfc690f3e319e86d34dd377bc9b64cd6b245f6aa6ee8b790c295640d0",
+        "source": "c441a09a8f7d7dcd06691ddf6446f42ad78e5d84d21fd418cc69b5387c905d72",
+        "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/sing/geo/geosite/google.srs"
+      },
+      "rules/online/custom_non_cn/tiktok.srs": {
+        "dataset": "",
+        "download": "e03967ca68e9b3c884987fad3ef39fa3c011355f6c40b4f0564603ba69066881",
+        "source": "aebe01477771792ed0b1f9d82c6faa7fa4d60d36fe1b36782dad5b6b76c7ef0b",
+        "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/sing/geo/geosite/tiktok.srs"
+      }
+    }
+  },
+  "geoip_cn": {
+    "bundle": "a8d74261a04e7620875610c01395eca7f4aa4b8b073c271de1ac56a6e0598647",
+    "fingerprint": "497e850e241398ac6bcbfa5910ec23ef198e874452116ad6f37575e63e4394b9",
+    "sources": {
+      "rules/online/geoip_cn/all-cn-ipv46-v4v6-a16d2d09.srs": {
+        "dataset": "",
+        "download": "c6b6fd8a0e64cf3d6e24256ccf17f9a032cc05c9117632db2ab7d2e5b4a895c4",
+        "source": "2e49315585cebe5e907fd99b1de8650859fd70e9eceab1c7b07575927461b6dc",
+        "url": "https://ispip.clang.cn/all_cn_ipv46.txt"
+      },
+      "rules/online/geoip_cn/geoip-cn.srs": {
+        "dataset": "",
+        "download": "842ab510857e9ea22242ececcbb11f91b9d0f1fbcf0e0e8ea3f39d86bf2aa87c",
+        "source": "2ee182dd80ae26c39fa401e157a58add0df3a9dab4a3cc7433f2fe5b33f51b03",
+        "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/sing/geo/geoip/cn.srs"
+      }
+    }
+  },
+  "geosite_cn": {
+    "bundle": "33a93d8de02cc0390883c719ec31b07e8112819068e73a87b9ec4d52f322a07f",
+    "fingerprint": "000bbebf9a66c98a1d60691c1e5c7d07ea7f7107e40bc0332fce8fc19a43d39f",
+    "sources": {
+      "rules/online/geosite_cn/china-list.srs": {
+        "dataset": "",
+        "download": "a7bab9561e881efb9fcea756f72749dc8ed2e8c6fe8a8e2f5f5a00f6fe0ed515",
+        "source": "765d70f50edf2bc9c285e5c7707c252dca367075c7cc24b84719931aaf770fc7",
+        "url": "https://raw.githubusercontent.com/Loyalsoldier/v2ray-rules-dat/release/china-list.txt"
+      },
+      "rules/online/geosite_cn/direct.srs": {
+        "dataset": "",
+        "download": "dedd9d5c176593ee7b2c8cb0deef5d31609059aa248999e3c3657ff3b2c77739",
+        "source": "bd4c8163edec4c439ba7ac5aaec5014ca88450716c2f8158c41a2062b3508fb4",
+        "url": "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/direct.txt"
+      },
+      "rules/online/geosite_cn/geosite-cn.srs": {
+        "dataset": "",
+        "download": "de0ed979f4f8def5097997e9bd1d02e90e375dd5d4eabd8107438892cdcdc4b4",
+        "source": "33a93d8de02cc0390883c719ec31b07e8112819068e73a87b9ec4d52f322a07f",
+        "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/sing/geo/geosite/cn.srs"
+      }
+    }
+  },
+  "geosite_non_cn": {
+    "bundle": "43966a04be54cb56b138394f6a6d085ac38bfb359061975e7299dcf36894ebbd",
+    "fingerprint": "875ba3e170d68a2a864c138ec4a3feb64c6614a914f24ab3d3cfa7f5095197a0",
+    "sources": {
+      "rules/online/geosite_non_cn/domains.srs": {
+        "dataset": "",
+        "download": "2a2bfe6180698b5553d9748f664c0d931c478f77df1e3b34ec51a7e993e09209",
+        "source": "8000d2c2f233e62ccd50fbb1eed79b6336969c6d6f5515bc14dcc79351adaf5d",
+        "url": "https://github.com/Loyalsoldier/cn-blocked-domain/raw/release/domains.txt"
+      },
+      "rules/online/geosite_non_cn/geolocation-!cn.srs": {
+        "dataset": "",
+        "download": "826edf7a93317e102a82477d32fada0bab72ee3abdebd2884c3d6b00c051cd71",
+        "source": "43966a04be54cb56b138394f6a6d085ac38bfb359061975e7299dcf36894ebbd",
+        "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/sing/geo/geosite/geolocation-!cn.srs"
+      },
+      "rules/online/geosite_non_cn/proxy-list.srs": {
+        "dataset": "",
+        "download": "0965b2a66f616d3be2e78e48d9bf706e76088ccd767b94b0c88d317613d0ad04",
+        "source": "58212235825c193c7040212cb495ef0ae3244e738c53cf351d5bf4b1c3c01062",
+        "url": "https://raw.githubusercontent.com/Loyalsoldier/v2ray-rules-dat/release/proxy-list.txt"
+      },
+      "rules/online/geosite_non_cn/proxy-tld-list.srs": {
+        "dataset": "",
+        "download": "f666d67fe4b3a87272f51bbf30aac2d56bd72edd79f4e8ea4b16f5de5828fc57",
+        "source": "b7d30be812c6de3e132ac67be21e9296dd4c4989331ae14731e8fead1f58d0b8",
+        "url": "https://raw.githubusercontent.com/Loyalsoldier/v2ray-rules-dat/release/proxy-tld-list.txt"
+      },
+      "rules/online/geosite_non_cn/proxy.srs": {
+        "dataset": "",
+        "download": "457f9fde6909a141a6fe6c1979967fed65893c604ba9e05050b2627ecc96d6fd",
+        "source": "d5eb81812399d34cfdd699ef61acf145ac20cbfefb373bdd207f8f7d8015a78d",
+        "url": "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/proxy.txt"
+      }
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "main": {
+    "max_entries": 20000,
+    "stale_ttl": 259200,
+    "save_interval": 1800
+  },
+  "domestic": {
+    "max_entries": 10000,
+    "stale_ttl": 259200,
+    "save_interval": 1800
+  },
+  "foreign": {
+    "max_entries": 5000,
+    "stale_ttl": 259200,
+    "save_interval": 1800
+  },
+  "foreign_ecs": {
+    "max_entries": 5000,
+    "stale_ttl": 259200,
+    "save_interval": 1800
+  }
+}

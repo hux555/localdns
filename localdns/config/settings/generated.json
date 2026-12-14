@@ -1,0 +1,14 @@
+{
+  "realip": {
+    "max_entries": 50000,
+    "save_interval": 3600
+  },
+  "fakeip": {
+    "max_entries": 50000,
+    "save_interval": 3600
+  },
+  "nodata": {
+    "max_entries": 50000,
+    "save_interval": 3600
+  }
+}

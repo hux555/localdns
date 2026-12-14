@@ -1,0 +1,54 @@
+[
+  {
+    "auto_update": true,
+    "detected_format": "srs",
+    "enable_regexp": true,
+    "enabled": false,
+    "files": "rules/online/custom_non_cn/tiktok.srs",
+    "last_updated": "2026-11-08T05:57:07Z",
+    "name": "Tiktok规则",
+    "rule_count": 40,
+    "type": "custom_non_cn",
+    "update_interval_hours": 24,
+    "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/sing/geo/geosite/tiktok.srs"
+  },
+  {
+    "auto_update": true,
+    "detected_format": "srs",
+    "enable_regexp": true,
+    "enabled": true,
+    "files": "rules/online/custom_non_cn/google.srs",
+    "last_updated": "2026-12-11T00:43:47Z",
+    "name": "Google",
+    "rule_count": 1055,
+    "type": "custom_non_cn",
+    "update_interval_hours": 24,
+    "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/sing/geo/geosite/google.srs"
+  },
+  {
+    "auto_update": true,
+    "detected_format": "srs",
+    "enable_regexp": true,
+    "enabled": true,
+    "files": "rules/online/custom_non_cn/bing.srs",
+    "last_updated": "2026-11-08T05:57:07Z",
+    "name": "Bing",
+    "rule_count": 41,
+    "type": "custom_non_cn",
+    "update_interval_hours": 24,
+    "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/sing/geo/geosite/bing.srs"
+  },
+  {
+    "auto_update": true,
+    "detected_format": "srs",
+    "enable_regexp": true,
+    "enabled": true,
+    "files": "rules/online/custom_non_cn/category-ai-chat-cn.srs",
+    "last_updated": "2026-12-11T00:43:47Z",
+    "name": "AI",
+    "rule_count": 230,
+    "type": "custom_non_cn",
+    "update_interval_hours": 24,
+    "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/sing/geo/geosite/category-ai-chat-!cn.srs"
+  }
+]

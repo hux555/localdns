@@ -1,0 +1,68 @@
+[
+  {
+    "auto_update": true,
+    "enabled": false,
+    "files": "rules/online/adguard/httpdns.txt",
+    "id": "259df415-c0c9-402d-844e-37eec627e1c7",
+    "last_updated": "2026-10-31T22:28:39Z",
+    "name": "httpdns",
+    "rule_count": 95,
+    "update_interval_hours": 24,
+    "url": "https://raw.githubusercontent.com/yyysuo/firetv/refs/heads/master/httpdns.txt"
+  },
+  {
+    "auto_update": true,
+    "enabled": false,
+    "files": "rules/online/adguard/ban.txt",
+    "id": "60f0c53b-e140-4add-8f71-9a069fe94796",
+    "last_updated": "2026-10-31T22:28:39Z",
+    "name": "pcdn1",
+    "rule_count": 24,
+    "update_interval_hours": 24,
+    "url": "https://thhbdd.github.io/Block-pcdn-domains/ban.txt"
+  },
+  {
+    "auto_update": true,
+    "enabled": false,
+    "files": "rules/online/adguard/pcdnfilter.txt",
+    "id": "caa59e00-10ff-410b-a908-eda46343b666",
+    "last_updated": "2026-10-31T22:28:39Z",
+    "name": "pcdn2",
+    "rule_count": 33,
+    "update_interval_hours": 24,
+    "url": "https://cdn.jsdelivr.net/gh/susetao/PCDNFilter-CHN-@main/PCDNFilter.txt"
+  },
+  {
+    "auto_update": true,
+    "enabled": false,
+    "files": "rules/online/adguard/awavenue-ads-rule-mosdns-v5.txt",
+    "id": "rs-000000000000000018d8881e326a517e",
+    "last_updated": "2026-10-31T22:28:39Z",
+    "name": "秋风",
+    "rule_count": 976,
+    "update_interval_hours": 24,
+    "url": "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/Filters/AWAvenue-Ads-Rule-Mosdns_v5.txt"
+  },
+  {
+    "auto_update": true,
+    "enabled": false,
+    "files": "rules/online/adguard/all.txt",
+    "id": "rs-000000000000000018e03e7ee4ced9d5",
+    "last_updated": "2026-12-11T22:19:22Z",
+    "name": "AdGuard",
+    "rule_count": 757356,
+    "update_interval_hours": 24,
+    "url": "https://raw.githubusercontent.com/BlueSkyXN/AdGuardHomeRules/master/all.txt"
+  },
+  {
+    "auto_update": true,
+    "enabled": false,
+    "files": "rules/online/adguard/oisd.txt",
+    "id": "rs-000000000000000018e6545505db4674",
+    "last_updated": "2026-12-11T22:19:26Z",
+    "name": "Oisd",
+    "rule_count": 213869,
+    "update_interval_hours": 24,
+    "url": "https://big.oisd.nl"
+  }
+]

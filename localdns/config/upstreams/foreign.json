@@ -1,0 +1,40 @@
+{
+  "upstreams": [
+    {
+      "tag": "Google_DoH2",
+      "enabled": true,
+      "protocol": "https",
+      "addr": "https://dns.google/dns-query",
+      "dial_addr": "8.8.8.8",
+      "socks5": "127.0.0.1:9666",
+      "provider": "Google"
+    },
+    {
+      "tag": "Cloudflare_DoH2",
+      "enabled": true,
+      "protocol": "https",
+      "addr": "https://cloudflare-dns.com/dns-query",
+      "dial_addr": "1.1.1.1",
+      "socks5": "127.0.0.1:9666",
+      "provider": "Cloudflare"
+    },
+    {
+      "tag": "Google_DoH3",
+      "enabled": true,
+      "protocol": "h3",
+      "addr": "https://dns.google/dns-query",
+      "dial_addr": "8.8.4.4",
+      "socks5": "127.0.0.1:9666",
+      "provider": "Google"
+    },
+    {
+      "tag": "Cloudflare_DoH3",
+      "enabled": true,
+      "protocol": "h3",
+      "addr": "https://cloudflare-dns.com/dns-query",
+      "dial_addr": "1.1.1.1",
+      "socks5": "127.0.0.1:9666",
+      "provider": "Cloudflare"
+    }
+  ]
+}

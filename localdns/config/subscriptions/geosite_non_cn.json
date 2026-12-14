@@ -1,0 +1,67 @@
+[
+  {
+    "auto_update": true,
+    "detected_format": "srs",
+    "enable_regexp": true,
+    "enabled": true,
+    "files": "rules/online/geosite_non_cn/geolocation-!cn.srs",
+    "last_updated": "2026-12-11T22:20:22Z",
+    "name": "geosite_non_cn",
+    "rule_count": 27411,
+    "type": "geosite_non_cn",
+    "update_interval_hours": 24,
+    "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/sing/geo/geosite/geolocation-!cn.srs"
+  },
+  {
+    "auto_update": true,
+    "detected_format": "txt",
+    "enable_regexp": true,
+    "enabled": false,
+    "files": "rules/online/geosite_non_cn/proxy-list.srs",
+    "last_updated": "2026-12-11T22:20:22Z",
+    "name": "国外域名",
+    "rule_count": 27456,
+    "type": "geosite_non_cn",
+    "update_interval_hours": 24,
+    "url": "https://raw.githubusercontent.com/Loyalsoldier/v2ray-rules-dat/release/proxy-list.txt"
+  },
+  {
+    "auto_update": true,
+    "detected_format": "clash_yaml",
+    "enable_regexp": true,
+    "enabled": false,
+    "files": "rules/online/geosite_non_cn/proxy.srs",
+    "last_updated": "2026-12-11T22:20:22Z",
+    "name": "代理域名",
+    "rule_count": 27304,
+    "type": "geosite_non_cn",
+    "update_interval_hours": 24,
+    "url": "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/proxy.txt"
+  },
+  {
+    "auto_update": true,
+    "detected_format": "txt",
+    "enable_regexp": true,
+    "enabled": false,
+    "files": "rules/online/geosite_non_cn/proxy-tld-list.srs",
+    "last_updated": "2026-11-22T00:09:26Z",
+    "name": "代理顶级域名",
+    "rule_count": 73,
+    "type": "geosite_non_cn",
+    "update_interval_hours": 24,
+    "url": "https://raw.githubusercontent.com/Loyalsoldier/v2ray-rules-dat/release/proxy-tld-list.txt"
+  },
+  {
+    "auto_update": true,
+    "detected_format": "txt",
+    "enable_regexp": true,
+    "enabled": false,
+    "files": "rules/online/geosite_non_cn/domains.srs",
+    "last_updated": "2026-12-11T22:20:19Z",
+    "name": "国内屏蔽域名",
+    "rule_count": 35696,
+    "type": "geosite_non_cn",
+    "update_interval_hours": 24,
+    "url": "https://github.com/Loyalsoldier/cn-blocked-domain/raw/release/domains.txt"
+  }
+]

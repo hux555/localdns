@@ -1,0 +1,10 @@
+{
+  "upstreams": [
+    {
+      "tag": "MS-Nexus",
+      "enabled": true,
+      "protocol": "udp",
+      "addr": "127.0.0.1:9333"
+    }
+  ]
+}

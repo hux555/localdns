@@ -1,0 +1,11 @@
+{
+  "adguard": false,
+  "block_aaaa": false,
+  "block_special_qtypes": true,
+  "client_policy": "normal",
+  "full_cache": true,
+  "prefer_family": "none",
+  "prefetch": true,
+  "request_blocking": true,
+  "route_cache": true
+}

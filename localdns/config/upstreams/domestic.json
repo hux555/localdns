@@ -1,0 +1,50 @@
+{
+  "upstreams": [
+    {
+      "tag": "阿里_UDP",
+      "enabled": true,
+      "protocol": "udp",
+      "addr": "223.5.5.5",
+      "provider": "阿里"
+    },
+    {
+      "tag": "阿里TCP",
+      "enabled": false,
+      "protocol": "tcp",
+      "addr": "223.5.5.5",
+      "provider": "阿里"
+    },
+    {
+      "tag": "阿里_DoQ",
+      "enabled": false,
+      "protocol": "quic",
+      "addr": "quic://dns.alidns.com",
+      "dial_addr": "223.5.5.5",
+      "provider": "阿里"
+    },
+    {
+      "tag": "阿里DOT",
+      "enabled": false,
+      "protocol": "tls",
+      "addr": "tls://dns.alidns.com",
+      "dial_addr": "223.5.5.5",
+      "provider": "阿里"
+    },
+    {
+      "tag": "阿里_DoH2",
+      "enabled": false,
+      "protocol": "https",
+      "addr": "https://dns.alidns.com/dns-query",
+      "dial_addr": "223.5.5.5",
+      "provider": "阿里"
+    },
+    {
+      "tag": "阿里_DoH3",
+      "enabled": false,
+      "protocol": "h3",
+      "addr": "https://dns.alidns.com/dns-query",
+      "dial_addr": "223.5.5.5",
+      "provider": "阿里"
+    }
+  ]
+}

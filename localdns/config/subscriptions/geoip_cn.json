@@ -1,0 +1,26 @@
+[
+  {
+    "auto_update": true,
+    "detected_format": "srs",
+    "enabled": true,
+    "files": "rules/online/geoip_cn/geoip-cn.srs",
+    "last_updated": "2026-12-11T00:43:47Z",
+    "name": "geoip_cn",
+    "rule_count": 5424,
+    "type": "geoip_cn",
+    "update_interval_hours": 24,
+    "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/sing/geo/geoip/cn.srs"
+  },
+  {
+    "auto_update": true,
+    "detected_format": "txt",
+    "enabled": true,
+    "files": "rules/online/geoip_cn/all-cn-ipv46-v4v6-a16d2d09.srs",
+    "last_updated": "2026-12-11T00:43:47Z",
+    "name": "中国大陆地址段",
+    "rule_count": 6446,
+    "type": "geoip_cn",
+    "update_interval_hours": 24,
+    "url": "https://ispip.clang.cn/all_cn_ipv46.txt"
+  }
+]

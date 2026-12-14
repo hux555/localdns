@@ -1,0 +1,41 @@
+[
+  {
+    "auto_update": true,
+    "detected_format": "srs",
+    "enable_regexp": true,
+    "enabled": true,
+    "files": "rules/online/geosite_cn/geosite-cn.srs",
+    "last_updated": "2026-11-08T05:57:07Z",
+    "name": "geosite_cn",
+    "rule_count": 110177,
+    "type": "geosite_cn",
+    "update_interval_hours": 24,
+    "url": "https://github.com/MetaCubeX/meta-rules-dat/raw/sing/geo/geosite/cn.srs"
+  },
+  {
+    "auto_update": true,
+    "detected_format": "txt",
+    "enable_regexp": true,
+    "enabled": false,
+    "files": "rules/online/geosite_cn/china-list.srs",
+    "last_updated": "2026-12-11T22:20:22Z",
+    "name": "国内域名",
+    "rule_count": 107908,
+    "type": "geosite_cn",
+    "update_interval_hours": 24,
+    "url": "https://raw.githubusercontent.com/Loyalsoldier/v2ray-rules-dat/release/china-list.txt"
+  },
+  {
+    "auto_update": true,
+    "detected_format": "clash_yaml",
+    "enable_regexp": true,
+    "enabled": false,
+    "files": "rules/online/geosite_cn/direct.srs",
+    "last_updated": "2026-12-11T22:20:22Z",
+    "name": "直联域名",
+    "rule_count": 108732,
+    "type": "geosite_cn",
+    "update_interval_hours": 24,
+    "url": "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/direct.txt"
+  }
+]
